@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "syncedAt": 1797147592210,
+  "syncedAt": 1797166543177,
   "sourcesUsed": [
     "Federal Reserve",
     "CNBC Economy",
@@ -50,13 +50,8 @@
     },
     {
       "media": "Google Business",
-      "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - Yahoo Finance",
-      "pubDate": "2026-12-12"
-    },
-    {
-      "media": "Google Business",
-      "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider - WCVB",
-      "pubDate": "2026-12-12"
+      "title": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? - MarketWatch",
+      "pubDate": "2026-12-11"
     },
     {
       "media": "Google Business",
@@ -65,8 +60,13 @@
     },
     {
       "media": "Google Business",
-      "title": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? - MarketWatch",
-      "pubDate": "2026-12-11"
+      "title": "Micron Is Down 36% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by the End of 2027. - The Motley Fool",
+      "pubDate": "2026-12-12"
+    },
+    {
+      "media": "Google Business",
+      "title": "Iran War Could Usher in a New Energy World Order - The New York Times",
+      "pubDate": "2026-12-12"
     }
   ]
 }
