@@ -1,9 +1,10 @@
 {
   "ok": true,
-  "syncedAt": 1797210146741,
+  "syncedAt": 1797234689111,
   "sourcesUsed": [
     "Federal Reserve",
-    "CNBC Economy"
+    "CNBC Economy",
+    "Google Business"
   ],
   "series": {},
   "headlines": [
@@ -46,6 +47,26 @@
       "media": "CNBC Economy",
       "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
       "pubDate": "2026-12-10"
+    },
+    {
+      "media": "Google Business",
+      "title": "Asia stocks rally into rate decisions, Nvidia test - Reuters",
+      "pubDate": "2026-12-14"
+    },
+    {
+      "media": "Google Business",
+      "title": "Anthropic CEO Says None of Its Models Are Too Risky to Release - Bloomberg.com",
+      "pubDate": "2026-12-14"
+    },
+    {
+      "media": "Google Business",
+      "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi - AP News",
+      "pubDate": "2026-12-14"
+    },
+    {
+      "media": "Google Business",
+      "title": "Credit card bills might go up for millions: ‘Unwelcome news’ - Cleveland.com",
+      "pubDate": "2026-12-13"
     }
   ]
 }
