@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "syncedAt": 1797296691519,
+  "syncedAt": 1797319921938,
   "sourcesUsed": [
     "Federal Reserve",
     "CNBC Economy",
@@ -30,6 +30,11 @@
     },
     {
       "media": "CNBC Economy",
+      "title": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint",
+      "pubDate": "2026-12-15"
+    },
+    {
+      "media": "CNBC Economy",
       "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
       "pubDate": "2026-12-14"
     },
@@ -44,28 +49,23 @@
       "pubDate": "2026-12-14"
     },
     {
-      "media": "CNBC Economy",
-      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-      "pubDate": "2026-12-11"
-    },
-    {
       "media": "Google Business",
-      "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ - AP News",
+      "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will - The New York Times",
       "pubDate": "2026-12-15"
     },
     {
       "media": "Google Business",
-      "title": "Asian Tech Stocks May Get Support From Oracle Beat: Markets Wrap - Bloomberg",
+      "title": "Oracle Wraps Abilene Data Center Ahead of Schedule, Earning Praise From OpenAI’s Greg Brockman: ‘Grateful for Our Partnership’ - Yahoo Finance",
+      "pubDate": "2026-12-15"
+    },
+    {
+      "media": "Google Business",
+      "title": "Connecticut shuts down unemployment system after suspicious activity; some claimant data may be exposed - WFSB",
       "pubDate": "2026-12-14"
     },
     {
       "media": "Google Business",
-      "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company - The New York Times",
-      "pubDate": "2026-12-14"
-    },
-    {
-      "media": "Google Business",
-      "title": "Social Security cuts off state computer connections. Could your benefits be affected? - Cleveland.com",
+      "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company - CNBC",
       "pubDate": "2026-12-14"
     }
   ]
