@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "syncedAt": 1797340600718,
+  "syncedAt": 1797361417707,
   "sourcesUsed": [
     "Federal Reserve",
     "CNBC Economy",
@@ -30,6 +30,16 @@
     },
     {
       "media": "CNBC Economy",
+      "title": "The economy isn&apos;t doing Main Street many favors",
+      "pubDate": "2026-12-15"
+    },
+    {
+      "media": "CNBC Economy",
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "pubDate": "2026-12-15"
+    },
+    {
+      "media": "CNBC Economy",
       "title": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint",
       "pubDate": "2026-12-15"
     },
@@ -39,23 +49,8 @@
       "pubDate": "2026-12-14"
     },
     {
-      "media": "CNBC Economy",
-      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-      "pubDate": "2026-12-14"
-    },
-    {
-      "media": "CNBC Economy",
-      "title": "Fed&apos;s Warsh may not be able to avoid the Cook case much longer",
-      "pubDate": "2026-12-14"
-    },
-    {
       "media": "Google Business",
-      "title": "Oracle Earnings: AI Spending Continues But is Generating Returns - Barron's",
-      "pubDate": "2026-12-15"
-    },
-    {
-      "media": "Google Business",
-      "title": "Principal's 401(k) outage has lasted almost two weeks. Cybersecurity pros say that's the new normal. - Business Insider",
+      "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates - CNBC",
       "pubDate": "2026-12-15"
     },
     {
@@ -65,7 +60,12 @@
     },
     {
       "media": "Google Business",
-      "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations - CNBC",
+      "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions - CNBC",
+      "pubDate": "2026-12-15"
+    },
+    {
+      "media": "Google Business",
+      "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
       "pubDate": "2026-12-15"
     }
   ]
