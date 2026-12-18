@@ -1,9 +1,10 @@
 {
   "ok": true,
-  "syncedAt": 1797597037417,
+  "syncedAt": 1797618537864,
   "sourcesUsed": [
     "Federal Reserve",
-    "CNBC Economy"
+    "CNBC Economy",
+    "Google Business"
   ],
   "series": {},
   "headlines": [
@@ -46,6 +47,26 @@
       "media": "CNBC Economy",
       "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
       "pubDate": "2026-12-17"
+    },
+    {
+      "media": "Google Business",
+      "title": "Theranos founder Elizabeth Holmes files motion to vacate conviction - The Washington Post",
+      "pubDate": "2026-12-18"
+    },
+    {
+      "media": "Google Business",
+      "title": "Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide - WSJ",
+      "pubDate": "2026-12-18"
+    },
+    {
+      "media": "Google Business",
+      "title": "German semiconductor stocks fall after Micron’s post-earnings slump - Yahoo Finance",
+      "pubDate": "2026-12-18"
+    },
+    {
+      "media": "Google Business",
+      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound - CNBC",
+      "pubDate": "2026-12-18"
     }
   ]
 }
