@@ -1,10 +1,9 @@
 {
   "ok": true,
-  "syncedAt": 1797575540005,
+  "syncedAt": 1797597037417,
   "sourcesUsed": [
     "Federal Reserve",
-    "CNBC Economy",
-    "Google Business"
+    "CNBC Economy"
   ],
   "series": {},
   "headlines": [
@@ -46,26 +45,6 @@
     {
       "media": "CNBC Economy",
       "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "pubDate": "2026-12-17"
-    },
-    {
-      "media": "Google Business",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries - The Verge",
-      "pubDate": "2026-12-17"
-    },
-    {
-      "media": "Google Business",
-      "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction - The New York Times",
-      "pubDate": "2026-12-18"
-    },
-    {
-      "media": "Google Business",
-      "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates - CNBC",
-      "pubDate": "2026-12-18"
-    },
-    {
-      "media": "Google Business",
-      "title": "The EU fines TikTok $2 billion over its 'addictive' design - NPR",
       "pubDate": "2026-12-17"
     }
   ]
